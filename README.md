@@ -50,6 +50,19 @@ Move to a 7-joint target:
 $PY z1_control_unitree_sdk2/scripts/joint_control.py --target "0,0,0,0,0,0,0" --duration 5
 ```
 
+Move to home or a custom 7-joint pose:
+
+```bash
+$PY z1_control_unitree_sdk2/scripts/home.py
+$PY z1_control_unitree_sdk2/scripts/home.py --target "0,0,-0.005,-0.074,0,0,0" --duration 8
+```
+
+Run the swing demo:
+
+```bash
+$PY z1_control_unitree_sdk2/scripts/swing_demo.py --cycles 1
+```
+
 If DDS auto interface selection fails, pass the interface used for CycloneDDS:
 
 ```bash
